@@ -1,6 +1,6 @@
 # Knowledge Graphs as a Discovery Mechanism for Post-Operative Complications
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20349069.svg)](https://doi.org/10.5281/zenodo.20349069)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20349068.svg)](https://doi.org/10.5281/zenodo.20349068)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Use a knowledge graph to discover directional relationships between
@@ -25,8 +25,13 @@ archive and the accompanying paper.
 **Software (this repository):**
 
 > Salman S. (2026). *Knowledge Graphs as a Discovery Mechanism for
-> Post-Operative Complications* (v0.1.0). Zenodo.
-> https://doi.org/10.5281/zenodo.20349069
+> Post-Operative Complications.* Zenodo.
+> https://doi.org/10.5281/zenodo.20349068
+
+The DOI above is the **concept DOI** and always resolves to the latest
+release. To cite a specific version, use the version DOI from the
+[Zenodo record](https://doi.org/10.5281/zenodo.20349068) (e.g.
+`10.5281/zenodo.20349069` for v0.1.0).
 
 **Paper:**
 
