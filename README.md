@@ -1,5 +1,8 @@
 # Knowledge Graphs as a Discovery Mechanism for Post-Operative Complications
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20349069.svg)](https://doi.org/10.5281/zenodo.20349069)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Use a knowledge graph to discover directional relationships between
 complications after elective lumbar fusion. Show that the KG reveals
 sources, bridges, and sinks; validate using traditional statistics;
@@ -22,8 +25,8 @@ archive and the accompanying paper.
 **Software (this repository):**
 
 > Salman S. (2026). *Knowledge Graphs as a Discovery Mechanism for
-> Post-Operative Complications.* Zenodo.
-> https://doi.org/<TBD>
+> Post-Operative Complications* (v0.1.0). Zenodo.
+> https://doi.org/10.5281/zenodo.20349069
 
 **Paper:**
 
@@ -32,8 +35,7 @@ archive and the accompanying paper.
 > review; full citation will be added upon acceptance.)
 
 A machine-readable citation block is provided in
-[`CITATION.cff`](CITATION.cff). The Zenodo DOI will be minted at the
-first tagged release and the placeholder above will be replaced.
+[`CITATION.cff`](CITATION.cff).
 
 ---
 
