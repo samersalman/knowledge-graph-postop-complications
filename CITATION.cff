@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite both the software and the paper:"
+title: "Knowledge Graphs as a Discovery Mechanism for Post-Operative Complications"
+abstract: >
+  Reference implementation of a knowledge-graph-based discovery
+  workflow for post-operative complications after elective lumbar
+  spinal fusion. Constructs a directed weighted complication
+  co-occurrence network from electronic health record data, decomposes
+  it via community detection and centrality, classifies nodes by
+  role (source / bridge / sink), and validates findings with
+  Bonferroni-corrected pairwise statistics and covariate-adjusted
+  logistic regression.
+type: software
+authors:
+  - family-names: Salman
+    given-names: Samer
+    email: samer.salman2021@gmail.com
+version: "0.1.0"
+date-released: "2026-05-22"
+license: MIT
+repository-code: "https://github.com/samersalman/knowledge-graph-postop-complications"
+keywords:
+  - knowledge graph
+  - electronic health records
+  - post-operative complications
+  - lumbar spinal fusion
+  - network analysis
+  - community detection
+  - centrality
+  - clinical informatics
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Salman
+      given-names: Samer
+      email: samer.salman2021@gmail.com
+  title: "Knowledge Graphs as a Discovery Mechanism for Post-Operative Complications: Application to Lumbar Spinal Fusion"
+  year: 2026
+  # doi: <TBD — fill in after acceptance and DOI registration>
+  # journal: <TBD>
+  # volume: <TBD>
+  # issue: <TBD>
+  # start: <TBD>
+  # end: <TBD>

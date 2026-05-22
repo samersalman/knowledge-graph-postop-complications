@@ -1,0 +1,74 @@
+# ─── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ─── Virtual environments ───────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ─── Editors and OS cruft ───────────────────────────────────────────────────
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── Local configuration with credentials ───────────────────────────────────
+# `config.example.py` is shipped as a template; users copy it to `config.py`
+# and fill in environment-specific paths and passwords.
+config.py
+*.env
+.env
+.env.*
+Neo4j-admin-credentials*.txt
+
+# ─── Data: databases and large binary sources ───────────────────────────────
+# Raw EHR data and database files must never enter the repository.
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.sqlite3
+
+# ─── Generated artifacts (regeneratable from scripts) ───────────────────────
+# Keep source `.py` scripts; ignore their generated outputs.
+output/
+*.pptx
+analysis/figures/
+analysis/tables/
+# Do not ignore *.md (README, docs, COMPLICATION_RANKS.md, etc.) or *.cff.
+
+# ─── Test and coverage artifacts ────────────────────────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ─── Jupyter ────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/

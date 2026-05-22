@@ -1,0 +1,39 @@
+subcategory,category,louvain_default,leiden_gamma_0.5,leiden_gamma_0.8,leiden_gamma_1.0,leiden_gamma_1.2,leiden_gamma_1.5,leiden_gamma_2.0,best_community,best_algorithm,best_gamma,best_modularity
+bleed_acute_blood_loss_anemia,Bleed,31,30,0,2,12,7,5,30,leiden,0.5,0.5000000000000001
+bleed_hematoma,Bleed,13,30,2,1,1,8,18,30,leiden,0.5,0.5000000000000001
+bleed_hemorrhage,Bleed,13,30,2,1,1,8,18,30,leiden,0.5,0.5000000000000001
+bleed_seroma,Bleed,13,30,2,1,1,8,23,30,leiden,0.5,0.5000000000000001
+cdvs_acute_myocardial_infarction,Cardiovascular,13,30,2,6,5,1,24,30,leiden,0.5,0.5000000000000001
+cdvs_cardiac_arrest,Cardiovascular,31,30,0,2,12,7,30,30,leiden,0.5,0.5000000000000001
+cdvs_cardiac_arrhythmia,Cardiovascular,31,30,0,2,12,6,22,30,leiden,0.5,0.5000000000000001
+cdvs_heart_failure,Cardiovascular,31,30,0,2,12,7,30,30,leiden,0.5,0.5000000000000001
+cdvs_vessel_injury,Cardiovascular,31,30,0,2,12,5,34,30,leiden,0.5,0.5000000000000001
+device_comp,Device,13,30,2,1,1,8,5,30,leiden,0.5,0.5000000000000001
+gi_postop_ileus,Gastrointestinal,31,30,0,2,10,5,25,30,leiden,0.5,0.5000000000000001
+infect_SSI,Infectious,13,30,2,6,7,15,27,30,leiden,0.5,0.5000000000000001
+infect_UTI,Infectious,31,30,0,2,10,13,35,30,leiden,0.5,0.5000000000000001
+infect_device_related,Infectious,13,30,2,1,0,10,15,30,leiden,0.5,0.5000000000000001
+infect_sepsis,Infectious,13,30,0,1,0,11,16,30,leiden,0.5,0.5000000000000001
+infect_septic_shock,Infectious,31,30,0,1,0,10,15,30,leiden,0.5,0.5000000000000001
+infect_spine,Infectious,13,30,2,1,0,10,15,30,leiden,0.5,0.5000000000000001
+infefct_pneumonia,Infectious,31,30,0,2,12,11,7,30,leiden,0.5,0.5000000000000001
+msk_postop_comp,Musculoskeletal,13,30,2,1,1,8,18,30,leiden,0.5,0.5000000000000001
+neuro_motor_sensory_deficit,Neurologic,13,30,0,2,5,1,24,30,leiden,0.5,0.5000000000000001
+neuro_nerve_comp,Neurologic,31,30,0,2,10,7,20,30,leiden,0.5,0.5000000000000001
+neuro_postop_comp,Neurologic,31,30,0,2,8,5,25,30,leiden,0.5,0.5000000000000001
+neuro_stroke,Neurologic,31,30,0,2,12,6,22,30,leiden,0.5,0.5000000000000001
+pressure_induced_deep_tissue_injury,Pressure Injury,13,30,2,6,5,1,24,30,leiden,0.5,0.5000000000000001
+pressure_ulcer_stage_3,Pressure Injury,31,30,2,2,8,4,27,30,leiden,0.5,0.5000000000000001
+pressure_ulcer_stage_4,Pressure Injury,26,26,3,9,6,2,26,26,leiden,0.5,0.5000000000000001
+pressure_ulcer_unstageable,Pressure Injury,13,30,2,6,7,15,27,30,leiden,0.5,0.5000000000000001
+renal_new_AKI,Renal,31,30,0,1,0,6,28,30,leiden,0.5,0.5000000000000001
+renal_new_dialysis_dependence,Renal,13,30,2,6,7,15,36,30,leiden,0.5,0.5000000000000001
+resp_ARDS,Respiratory,31,30,0,2,8,4,31,30,leiden,0.5,0.5000000000000001
+resp_failure_postop,Respiratory,31,30,0,2,8,4,31,30,leiden,0.5,0.5000000000000001
+resp_general_comp,Respiratory,31,30,0,2,8,4,32,30,leiden,0.5,0.5000000000000001
+throm_DVT,Thromboembolic,31,30,0,2,8,4,33,30,leiden,0.5,0.5000000000000001
+throm_PE,Thromboembolic,31,30,0,2,12,7,34,30,leiden,0.5,0.5000000000000001
+throm_other,Thromboembolic,31,30,0,2,10,13,33,30,leiden,0.5,0.5000000000000001
+wound_dehiscence,Wound,13,30,2,6,7,15,36,30,leiden,0.5,0.5000000000000001
+wound_non_infectious_comp,Wound,13,30,2,1,1,8,18,30,leiden,0.5,0.5000000000000001
+other_complications,other,13,30,2,6,1,8,23,30,leiden,0.5,0.5000000000000001

@@ -1,0 +1,18 @@
+{
+  "total_surgeries_v24": 99867,
+  "preop_trauma_excluded": 38687,
+  "preop_malignancy_excluded": 12965,
+  "preop_spine_infection_excluded": 5108,
+  "elective_total": 53357,
+  "aki_count_elective": 1455,
+  "aki_rate_elective_pct": 2.73,
+  "n_unique_complications_surgeries": 21767,
+  "n_cascade_pairs_tested": 995,
+  "bonferroni_alpha": 5.0251256281407036e-05,
+  "n_nominally_significant": 422,
+  "n_bonferroni_significant": 183,
+  "aki_cascade_pairs_found": 6,
+  "n_aki_pairs_tested": 36,
+  "aki_bonferroni_alpha": 0.001388888888888889,
+  "n_aki_bonferroni_significant": 4
+}

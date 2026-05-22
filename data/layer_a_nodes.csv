@@ -1,0 +1,39 @@
+subcategory,category,n_surgeries
+bleed_acute_blood_loss_anemia,Bleed,7973
+bleed_hematoma,Bleed,276
+bleed_hemorrhage,Bleed,104
+bleed_seroma,Bleed,331
+cdvs_acute_myocardial_infarction,Cardiovascular,325
+cdvs_cardiac_arrest,Cardiovascular,43
+cdvs_cardiac_arrhythmia,Cardiovascular,3511
+cdvs_heart_failure,Cardiovascular,1388
+cdvs_vessel_injury,Cardiovascular,168
+device_comp,Device,1678
+gi_postop_ileus,Gastrointestinal,537
+infect_SSI,Infectious,989
+infect_UTI,Infectious,1475
+infect_device_related,Infectious,229
+infect_sepsis,Infectious,456
+infect_septic_shock,Infectious,72
+infect_spine,Infectious,426
+infefct_pneumonia,Infectious,454
+msk_postop_comp,Musculoskeletal,4822
+neuro_motor_sensory_deficit,Neurologic,2779
+neuro_nerve_comp,Neurologic,796
+neuro_postop_comp,Neurologic,3952
+neuro_stroke,Neurologic,239
+other_complications,other,556
+pressure_induced_deep_tissue_injury,Pressure Injury,8
+pressure_ulcer_stage_3,Pressure Injury,16
+pressure_ulcer_stage_4,Pressure Injury,4
+pressure_ulcer_unstageable,Pressure Injury,20
+renal_new_AKI,Renal,1446
+renal_new_dialysis_dependence,Renal,53
+resp_ARDS,Respiratory,16
+resp_failure_postop,Respiratory,978
+resp_general_comp,Respiratory,369
+throm_DVT,Thromboembolic,726
+throm_PE,Thromboembolic,504
+throm_other,Thromboembolic,149
+wound_dehiscence,Wound,741
+wound_non_infectious_comp,Wound,248

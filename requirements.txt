@@ -1,0 +1,24 @@
+# Knowledge Graphs as a Discovery Mechanism for Post-Operative Complications
+# Python dependencies. Pinned loosely so that the code installs and runs on
+# any reasonably modern Python 3.10+ environment. If you need exact pins for
+# bit-for-bit reproduction, generate them with `pip freeze > requirements.lock`
+# in a fresh virtual environment.
+
+# ─── Graph database driver ──────────────────────────────────────────────────
+neo4j>=5.0,<6.0
+
+# ─── Data wrangling ─────────────────────────────────────────────────────────
+pandas>=1.5
+numpy>=1.23
+
+# ─── Statistics ─────────────────────────────────────────────────────────────
+scipy>=1.10
+statsmodels>=0.14
+
+# ─── Network analysis ──────────────────────────────────────────────────────
+networkx>=3.0
+
+# ─── Figures and document generation ────────────────────────────────────────
+matplotlib>=3.6
+python-docx>=0.8.11
+python-pptx>=0.6.21
